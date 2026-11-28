@@ -38,7 +38,7 @@ def valida(pasta, frase):
     pal = [p for p in nrm(frase).split() if len(p) > 2]
     ok = lambda c, s: print(("OK   " if c else "FALHA"), s)
     ok(nrm(frase) in nrm(tit), f"frase exata no título: {tit}")
-    ok(nrm(tit).find(pal[0]) < 25, "frase no começo do título")
+    ok(0 <= nrm(tit).find(pal[0]) < 25, "frase no começo do título")
     ok(len(tit) <= 70, f"título com {len(tit)} caracteres (até 70)")
     ok(nrm(frase) in nrm(desc[:200]), "frase exata nos 200 primeiros caracteres da descrição")
     ok(len(desc) <= 5000, f"descrição com {len(desc)} caracteres")
