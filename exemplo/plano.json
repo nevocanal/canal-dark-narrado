@@ -1,0 +1,15 @@
+[
+ [[null, "titulo", {"linhas": [["FEITO 100%", "t"], ["POR UMA IA", "D"]], "tam": 170}],
+  ["O roteiro", "lista", {"titulo": "O QUE A IA FEZ", "itens": [["roteiro", "ok"], ["voz", "ok"], ["animações e legenda", "ok"]], "ats": [0.1, "a voz", "cada animacao"]}],
+  ["Ninguem abriu", "pose", {"pose": "padrao", "linhas": [["SEM PROGRAMA", "t"], ["DE EDIÇÃO", "A"]]}]],
+ [[null, "numero", {"valor": 3, "rotulo": "PASSOS", "cor": "d"}],
+  ["e o terceiro", "titulo", {"linhas": [["O 3º", "A"], ["QUASE NINGUÉM MOSTRA", "t"]], "tam": 130}]],
+ [[null, "titulo", {"linhas": [["PASSO 1", "D"], ["O ROTEIRO", "t"]], "etiqueta": "PASSO 1"}],
+  ["e o Claude", "tela", {"img": "exemplo-tela.png", "url": "seu-projeto/fala.md", "kfs": [[0, [800, 450, 1600]], ["blocos curtos", [520, 300, 960]]], "marcas": [["blocos curtos", [80, 150, 900, 330], "caixa", "m"]], "etiqueta": "PASSO 1"}]],
+ [[null, "titulo", {"linhas": [["PASSO 2", "D"], ["A VOZ", "t"]], "etiqueta": "PASSO 2"}],
+  ["e outro programa", "barras", {"titulo": "O TEMPO DE CADA PALAVRA", "itens": [["\"Passo\"", 1, "d", "0,0 s"], ["\"2\"", 2, "d", "0,4 s"], ["\"a voz\"", 3, "o", "0,7 s"]], "ats": [0.1, 0.5, 0.9], "etiqueta": "PASSO 2"}]],
+ [[null, "titulo", {"linhas": [["PASSO 3", "D"], ["A MONTAGEM", "t"]], "etiqueta": "PASSO 3"}],
+  ["Por isso", "citacao", {"titulo": "A regra de ouro", "texto": ["Cada cena começa numa palavra,", "e não num segundo fixo."], "marca": [0], "at_marca": 0.6, "fonte": "canal-dark-narrado"}]],
+ [[null, "inscricao", {"texto": "VÍDEO NOVO TODA SEMANA"}],
+  ["o video completo", "final", {}]]
+]

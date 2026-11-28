@@ -1,0 +1,9 @@
+{
+ "voz": {"motor": "edge", "nome": "pt-BR-AntonioNeural", "velocidade": "+8%"},
+ "tema": {"fundo": [222, 219, 246], "destaque": [92, 60, 224], "alerta": [232, 38, 66], "ok": [0, 140, 96], "marca": [255, 214, 64]},
+ "personagem": "personagem",
+ "musica": [],
+ "musica_db": 20,
+ "arquivo": "video-final.mp4",
+ "correcoes": {"Cloud": "Claude", "Cláudio": "Claude"}
+}
